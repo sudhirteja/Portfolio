@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sudhir Teja — Research Associate at the intersection of research, design, and tech. Policy analysis, data science, and programme monitoring.">
+  <title>Sudhir Teja — Research Associate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Minimal floating navigation -->
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <a href="#" class="nav__logo">Sudhir Teja</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+    <div class="nav__mobile" id="mobile-menu" hidden>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero: split editorial — oversized headline + portrait -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Research Associate</p>
+        <h1 id="hero-heading" class="hero__title">
+          Making data and narrative accessible to the public
+        </h1>
+        <p class="hero__lead">
+          I work at the intersection of research, design, and technology — turning dense, unstructured information into evidence that decision-makers can actually use.
+        </p>
+        <a href="#work" class="hero__cta">View selected work</a>
+      </div>
+      <div class="hero__portrait">
+        <!-- TODO: Replace with portrait photograph -->
+        <div class="placeholder-image placeholder-image--portrait" role="img" aria-label="Portrait placeholder — photograph coming soon">
+          <span class="placeholder-image__label">Portrait</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About: mission-first, cerebral tone -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="about__grid">
+        <div class="about__intro">
+          <h2 id="about-heading" class="section__title">About</h2>
+          <p class="about__mission">
+            Research and coordination professional bridging policy analysis, data science, and programme monitoring — I turn dense, unstructured information into evidence that decision-makers can actually use.
+          </p>
+        </div>
+        <div class="about__body">
+          <p>
+            My work sits at the intersection of stakeholder coordination and data-driven research — from building AI-assisted workflows that structured 346+ government reports into a research database, to reducing case escalations by ~15% through policy and SOP improvements at Accenture.
+          </p>
+          <p>
+            Whether it's designing an SQL database of flood-monitoring indicators, running mixed-methods research with senior stakeholders, or coordinating 120+ person workshops end-to-end, I bring the same instinct: find the signal in the noise, and make it usable.
+          </p>
+          <p>
+            Outside of research, I'm usually organizing something — whether it's a queer collective's largest workshop yet or an archive full of colonial-era army records. Always happy to talk data, policy, or Assam's floods.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work: case studies -->
+    <section id="work" class="work section" aria-labelledby="work-heading">
+      <header class="work__header">
+        <h2 id="work-heading" class="section__title">Selected Work</h2>
+        <p class="work__subtitle">Evidence, systems, and stories at civilization scale</p>
+      </header>
+
+      <!-- Case Study: Assam Flood Disaster Analytics -->
+      <article class="case-study" aria-labelledby="cs1-title">
+        <div class="case-study__meta">
+          <span class="case-study__context">Personal</span>
+          <span class="case-study__index">01</span>
+        </div>
+
+        <div class="case-study__hero-grid">
+          <div class="case-study__intro">
+            <h3 id="cs1-title" class="case-study__title">Assam Flood Disaster Analytics</h3>
+            <p class="case-study__problem">
+              ASDMA publishes flood data as static PDFs, making historical trends, cross-district comparisons, and resource-allocation decisions difficult. Critical disaster data exists but is functionally inaccessible for analysis.
+            </p>
+          </div>
+          <figure class="case-study__featured">
+            <img
+              src="assets/images/cs1-1-screenshot-2026-08-01-154700.png"
+              alt="Counterscope dashboard showing flood archive overview with heatmap and key statistics"
+              loading="lazy"
+              width="1200"
+              height="675"
+            >
+          </figure>
+        </div>
+
+        <div class="case-study__details">
+          <div class="case-study__block">
+            <h4 class="case-study__label">My Role</h4>
+            <p>I built the end-to-end pipeline: a scraper to collect PDFs, a parser to extract structured data, a database to store it, and an interactive dashboard for analysis.</p>
+          </div>
+          <div class="case-study__block">
+            <h4 class="case-study__label">Process</h4>
+            <p>Coming from a humanities/social sciences background, I first studied existing flood literature and how disaster data connects to community impact — not just as numbers, but as decisions affecting real allocation of resources. This shaped the project as a sociotechnical problem, not just a scraping exercise: the goal was closing the gap between data publication and data usability for decision-makers.</p>
+          </div>
+          <div class="case-study__block">
+            <h4 class="case-study__label">Key Decisions</h4>
+            <p>Grounding the analysis in established disaster-risk metrics (rather than inventing new ones) so outputs would be legible and usable by governments, NGOs, and researchers already working in disaster management — prioritizing interoperability over novelty.</p>
+          </div>
+          <div class="case-study__block">
+            <h4 class="case-study__label">Outcome</h4>
+            <p>Static, siloed flood reports became a structured, open dataset — enabling temporal and comparative analysis. This creates a foundation for better resource targeting and opens possibilities for community-sourced data collection going forward.</p>
+          </div>
+        </div>
+
+        <div class="case-study__screens">
+          <figure class="case-study__screen">
+            <img
+              src="assets/images/cs1-2-screenshot-2026-08-01-154807.png"
+              alt="Interactive flood risk map with district and revenue circle filters"
+              loading="lazy"
+              width="1200"
+              height="675"
+            >
+          </figure>
+          <figure class="case-study__screen case-study__screen--offset">
+            <img
+              src="assets/images/cs1-3-screenshot-2026-08-01-154850.png"
+              alt="Seasonal flood patterns charts showing population affected, crop damage, deaths, and relief camp data"
+              loading="lazy"
+              width="1200"
+              height="675"
+            >
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- Expertise: encyclopedic density — scrollable filter lists -->
+    <section id="expertise" class="expertise section" aria-labelledby="expertise-heading">
+      <header class="expertise__header">
+        <h2 id="expertise-heading" class="section__title">Expertise</h2>
+        <p class="expertise__subtitle">The full map of what we work with</p>
+      </header>
+
+      <div class="filter-lists">
+        <div class="filter-list">
+          <h3 class="filter-list__title">Data &amp; Engineering</h3>
+          <ul class="filter-list__items" tabindex="0" aria-label="Data and engineering skills">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Regex</li>
+            <li>SQL</li>
+            <li>Data Extraction</li>
+            <li>Data Structuring</li>
+            <li>Database Design</li>
+            <li>Web Scraping</li>
+            <li>PDF Parsing</li>
+            <li>API Integration</li>
+            <li>AI-Assisted Workflows</li>
+          </ul>
+        </div>
+
+        <div class="filter-list">
+          <h3 class="filter-list__title">Policy &amp; Research</h3>
+          <ul class="filter-list__items" tabindex="0" aria-label="Policy and research skills">
+            <li>Policy Analysis</li>
+            <li>Program Analysis</li>
+            <li>Case Review</li>
+            <li>SOP Design</li>
+            <li>Evidence Synthesis</li>
+            <li>Mixed-Methods Research</li>
+            <li>Semi-Structured Interviews</li>
+            <li>Archival Research</li>
+            <li>Literature Review</li>
+            <li>Monitoring &amp; Evaluation</li>
+            <li>Indicator Design</li>
+            <li>Process Improvement</li>
+          </ul>
+        </div>
+
+        <div class="filter-list">
+          <h3 class="filter-list__title">Coordination &amp; Communication</h3>
+          <ul class="filter-list__items" tabindex="0" aria-label="Coordination and communication skills">
+            <li>Stakeholder Coordination</li>
+            <li>Cross-Functional Teams</li>
+            <li>Workshop Facilitation</li>
+            <li>Conference Coordination</li>
+            <li>Knowledge Management</li>
+            <li>Documentation</li>
+            <li>Reporting</li>
+            <li>Communication Materials</li>
+            <li>Data Visualization</li>
+            <li>Interactive Dashboards</li>
+            <li>Excel</li>
+            <li>KoboToolbox</li>
+          </ul>
+        </div>
+
+        <div class="filter-list">
+          <h3 class="filter-list__title">Design &amp; Tools</h3>
+          <ul class="filter-list__items" tabindex="0" aria-label="Design and tool skills">
+            <li>Figma</li>
+            <li>Canva</li>
+            <li>Google Workspace</li>
+            <li>PowerPoint</li>
+            <li>Presentation Design</li>
+            <li>Information Design</li>
+            <li>UX Research</li>
+            <li>Data Storytelling</li>
+            <li>Visual Communication</li>
+            <li>Editorial Layout</li>
+            <li>Brand Systems</li>
+            <li>Prototyping</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <h2 id="contact-heading" class="section__title">Let's connect</h2>
+          <p class="contact__lead">
+            Always happy to talk data, policy, or Assam's floods — reach out for research collaborations, policy work, or just a conversation.
+          </p>
+        </div>
+        <div class="contact__links">
+          <a href="mailto:sudhirteja01@gmail.com" class="contact__link">
+            <span class="contact__link-label">Email</span>
+            <span class="contact__link-value">sudhirteja01@gmail.com</span>
+          </a>
+          <!-- TODO: Add LinkedIn profile URL when available -->
+          <div class="contact__link contact__link--static">
+            <span class="contact__link-label">LinkedIn</span>
+            <span class="contact__link-value">Connect on LinkedIn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; 2026 Sudhir Teja. Research Associate.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
